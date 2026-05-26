@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Tharun 👋
 
-<!--
-**GitThaRun/GitTharun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst & AI/ML Enthusiast
 
-Here are some ideas to get you started:
+I build real-world projects focused on:
+- Data Analytics
+- Dashboard Development
+- Machine Learning
+- Business Insights
+- Java Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tech Stack
+
+### Languages
+- Java
+- Python
+- SQL
+
+### Data Analytics
+- Excel
+- Power Query
+- Power BI
+- Pandas
+- NumPy
+
+## Current Focus
+- Building Data Analytics Portfolio Projects
+- Learning AI/ML Fundamentals
+- Strengthening DSA with Java
+- Creating Interactive Dashboards
+
+---
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/jami-tharun
+- GitHub: https://github.com/GitThaRun
